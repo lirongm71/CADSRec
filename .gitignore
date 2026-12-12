@@ -1,0 +1,46 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE / editor / project config
+.idea/
+.vscode/
+.claude/
+.codex_*/
+.DS_Store
+
+# Backups
+*.bak
+*.bak_*
+*~
+
+# Raw downloaded data (obtain separately — see README)
+/data/
+
+# Large generated datasets (obtain/generate separately — see README)
+src/data/Amazon-Electronics-SemiSyn/
+src/data/KuaiRand-Pure/
+src/data/kuairec/
+src/data/KuaiRec*/
+src/data/*.zip
+src/data/*.tar.gz
+# Echo-chamber variant (not used in the paper)
+src/data/observations/*echo_chamber*
+src/data/interventions/*echo_chamber*
+
+# Generic large-data archives
+*.zip
+*.tar.gz
+*.csv
+*.csv.gz
+*.npz
+*.npy
+*.json.gz
+
+# Model checkpoints & training logs
+src/output/
+*.pt
+*.pth
+*.ckpt
+*.log
